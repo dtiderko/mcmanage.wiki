@@ -1,5 +1,3 @@
-# Send Hello
-
 Send hello to the application and receive a response.
 
 ## URL
