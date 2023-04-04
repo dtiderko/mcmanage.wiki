@@ -1,4 +1,6 @@
-Send hello to the application and receive a response.
+# Send Hello
+
+Print "Hello from client" on the application's console and receive a response text.
 
 ## URL
 
